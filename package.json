@@ -12,7 +12,6 @@
 	"workspaces": [
 		"packages/*"
 	],
-	"packageManager": "pnpm@10.33.0",
 	"scripts": {
 		"optimize": "svgo -i ./icons",
 		"build": "pnpm optimize && pnpm -r run rebuild && node ./update.js"
