@@ -30,9 +30,9 @@
 	],
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
-		"astro": "^7.5.2",
+		"astro": "^7.5.3",
 		"pascalcase": "^2.0.0",
-		"rimraf": "^6.1.5",
+		"rimraf": "^6.1.6",
 		"typescript": "^6.0.3"
 	},
 	"keywords": [
